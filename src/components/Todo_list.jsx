@@ -66,7 +66,7 @@ const Todo_list = () => {
 
   return (
     <div className="todo-container">
-      <h1 className="animate__animated  animate__fadeIn">Todo List</h1>
+      <h1 className="animate__animated  animate__fadeIn">Todo_List</h1>
 
       <form onSubmit={handleSubmit}>
         <input
